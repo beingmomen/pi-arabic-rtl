@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  smoke:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install Pi
+        run: npm install -g @earendil-works/pi-coding-agent
+      - name: Install package
+        run: npm install
+      - name: Run patch
+        run: node bin/pi-arabic-rtl.cjs
+      - name: Re-run (idempotent)
+        run: node bin/pi-arabic-rtl.cjs

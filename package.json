@@ -15,10 +15,14 @@
   "homepage": "https://pi.dev/packages",
   "repository": {
     "type": "git",
-    "url": "https://github.com/beingmomen/pi-arabic-rtl.git"
+    "url": "git+https://github.com/beingmomen/pi-arabic-rtl.git"
   },
   "bugs": {
     "url": "https://github.com/beingmomen/pi-arabic-rtl/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/beingmomen"
   },
   "pi": {
     "extensions": [
@@ -28,6 +32,11 @@
   "engines": {
     "node": ">=20"
   },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
   "bin": {
     "pi-arabic-rtl": "bin/pi-arabic-rtl.cjs"
   },
@@ -36,6 +45,9 @@
     "bin",
     "lib",
     "README.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
     "LICENSE"
   ]
 }
