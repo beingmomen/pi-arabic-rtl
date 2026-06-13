@@ -1,0 +1,41 @@
+{
+  "name": "pi-arabic-rtl",
+  "version": "0.1.2",
+  "description": "Arabic/RTL rendering support patch for Pi TUI on terminals that do not handle BiDi text correctly.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "arabic",
+    "rtl",
+    "bidi",
+    "terminal"
+  ],
+  "license": "MIT",
+  "homepage": "https://pi.dev/packages",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/beingmomen/pi-arabic-rtl.git"
+  },
+  "bugs": {
+    "url": "https://github.com/beingmomen/pi-arabic-rtl/issues"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "pi-arabic-rtl": "bin/pi-arabic-rtl.cjs"
+  },
+  "files": [
+    "extensions",
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ]
+}
